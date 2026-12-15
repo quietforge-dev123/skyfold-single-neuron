@@ -1,0 +1,14 @@
+# Allow only release files at the repository root.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/NOTICE.md
+!/SECURITY.md
+!/DISCLAIMER.md
+!/requirements.txt
+!/watch_bird.py
+!/main.py
+!/brain.py
+!/random_pipes.py
+!/bird_model_original.json
